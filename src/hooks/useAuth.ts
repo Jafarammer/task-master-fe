@@ -1,8 +1,9 @@
 import { useState } from "react";
-import { useFormik, FormikProps } from "formik";
+import { useFormik,  } from "formik";
+import type {FormikProps} from 'formik'
 import { useNavigate, useSearchParams } from "react-router-dom";
 import useSnackbarAlert from "./useSnackbarAlert";
-import {
+import type {
   IRegisterPayload,
   IForgotPasswordPayload,
   ILoginPayload,

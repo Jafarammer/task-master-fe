@@ -29,7 +29,7 @@ import {
 // custome hooks
 import useMyTask from "../../hooks/useMyTask";
 // type declaration
-import { TMenuState, TPagination } from "../../types/common";
+import type { TMenuState, TPagination } from "../../types/common";
 // helper
 import { ParamsFilter } from "../../helpers/filterParamsHelper";
 

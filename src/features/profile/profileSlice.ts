@@ -1,6 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
 import { fetchProfile, updateProfile } from "./profileThunk";
-import { IProfileData } from "../../interfaces/profileInterface";
+import type { IProfileData } from "../../interfaces/profileInterface";
 
 interface IProfileState {
   profiles: IProfileData | null;

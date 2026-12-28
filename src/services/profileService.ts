@@ -1,5 +1,5 @@
 import api from "../app/api";
-import {
+import type {
   IProfileResponse,
   IUpdateProfilePicturePayload,
   IUpdateProfilePasswordPayload,

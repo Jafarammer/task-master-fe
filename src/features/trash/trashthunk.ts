@@ -1,10 +1,10 @@
 import api from "../../app/api";
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import {
+import type {
   IApiErrorResponse,
   IApiParams,
 } from "../../interfaces/commonInterface";
-import {
+import type {
   ITrashResponse,
   ITrashStatisticsResponse,
 } from "../../interfaces/trashInterface";

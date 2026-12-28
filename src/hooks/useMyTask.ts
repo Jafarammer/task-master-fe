@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useFormik, FormikProps } from "formik";
+import { useFormik, type FormikProps } from "formik";
 import dayjs from "dayjs";
 import { useNavigate, useParams } from "react-router-dom";
 import { useAppDispatch } from "../app/hooks";
@@ -10,7 +10,10 @@ import {
   fetchCompletedTask,
   fetchPendingTask,
 } from "../features/myTask/myTaskThunk";
-import { IMyTaskPayload, IMyTaskData } from "../interfaces/myTaskInterface";
+import type {
+  IMyTaskPayload,
+  IMyTaskData,
+} from "../interfaces/myTaskInterface";
 import { validations } from "../validations";
 import {
   createTask,

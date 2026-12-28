@@ -1,6 +1,6 @@
 import { useAppDispatch } from "../app/hooks";
 import { showSnackbar } from "../features/components/snackbarSlice";
-import { TSnackbarState } from "../types/common";
+import type { TSnackbarState } from "../types/common";
 
 type useSnackbarAlertReturn = (
   message: string,

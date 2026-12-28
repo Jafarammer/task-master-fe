@@ -1,4 +1,5 @@
-import { useState, MouseEventHandler, Dispatch, SetStateAction } from "react";
+import { useState } from "react";
+import type {MouseEventHandler, Dispatch, SetStateAction} from 'react'
 import {
   TextField,
   FormControl,
@@ -10,7 +11,7 @@ import {
 } from "@mui/material";
 import { Visibility, VisibilityOff } from "@mui/icons-material";
 import useProfile from "../../hooks/useProfile";
-import { TShowPassword } from "../../types/common";
+import type { TShowPassword } from "../../types/common";
 // styles
 import { fontBodySX } from "./styles";
 

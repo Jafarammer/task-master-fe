@@ -1,4 +1,5 @@
-import { useState, Dispatch, SetStateAction, useEffect } from "react";
+import { useState,  useEffect } from "react";
+import type {Dispatch, SetStateAction,} from 'react'
 import { useAppDispatch } from "../app/hooks";
 import {
   hardDeleteTask,
@@ -7,7 +8,7 @@ import {
 } from "../services/trashService";
 import { fetchTrash, fetchTrashStatistics } from "../features/trash/trashthunk";
 import useSnackbarAlert from "./useSnackbarAlert";
-import { TLoadingType, TPagination } from "../types/common";
+import type { TLoadingType, TPagination } from "../types/common";
 import { parseApiError } from "../utils/apiError";
 
 type useTrashReturn = {

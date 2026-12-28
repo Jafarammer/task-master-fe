@@ -1,6 +1,6 @@
 // taskFilter.styles.ts
 import { alpha } from "@mui/material/styles";
-import { Theme, SxProps } from "@mui/material/styles";
+import type { Theme, SxProps } from "@mui/material/styles";
 
 export const toggleGroupSx = (): SxProps<Theme> => (theme) => ({
   width: { xs: "100%", sm: "auto" },

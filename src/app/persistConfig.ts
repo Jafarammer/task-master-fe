@@ -1,5 +1,5 @@
 import localforage from "localforage";
-import { PersistConfig } from "redux-persist";
+import type { PersistConfig } from "redux-persist";
 
 const persistConfig: PersistConfig<any> = {
   key: "root",

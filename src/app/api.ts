@@ -1,4 +1,5 @@
-import axios, { AxiosError, InternalAxiosRequestConfig } from "axios";
+import axios, { AxiosError } from "axios";
+import type { InternalAxiosRequestConfig } from "axios";
 import {
   getAccessToken,
   removeAccessToken,
@@ -62,7 +63,7 @@ api.interceptors.response.use(
 
       try {
         const refreshResponse = await refreshApi.post<RefreshTokenResponse>(
-          "/auth/refresh-token",
+          "/token/refresh-token",
         );
 
         const newAccessToken = refreshResponse.data.accessToken;
@@ -73,9 +74,9 @@ api.interceptors.response.use(
 
         return api(originalRequest);
       } catch (refreshError) {
-        removeAccessToken();
+        // removeAccessToken();
 
-        window.location.href = "/login";
+        // window.location.href = "/login";
 
         return Promise.reject(refreshError);
       }

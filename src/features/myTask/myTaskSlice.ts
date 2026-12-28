@@ -1,11 +1,12 @@
-import { createSlice, PayloadAction } from "@reduxjs/toolkit";
+import { createSlice,  } from "@reduxjs/toolkit";
+import type {PayloadAction} from '@reduxjs/toolkit'
 import {
   fetchAllTask,
   fetchCompletedTask,
   fetchPendingTask,
 } from "./myTaskThunk";
-import { IApiErrorResponse } from "../../interfaces/commonInterface";
-import { IMyTaskResponse } from "../../interfaces/myTaskInterface";
+import type { IApiErrorResponse } from "../../interfaces/commonInterface";
+import type { IMyTaskResponse } from "../../interfaces/myTaskInterface";
 
 interface MyTaskState {
   tasks: IMyTaskResponse["data"];

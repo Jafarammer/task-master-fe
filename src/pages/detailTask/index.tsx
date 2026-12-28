@@ -29,7 +29,7 @@ import {
 import dayjs from "dayjs";
 import { DeleteConfirmDialog } from "../../components";
 import useMyTask from "../../hooks/useMyTask";
-import {
+import type {
   IMyTaskDetailResponse,
   IMyTaskData,
 } from "../../interfaces/myTaskInterface";

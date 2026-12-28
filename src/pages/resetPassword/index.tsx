@@ -1,4 +1,5 @@
-import { useState, MouseEventHandler } from "react";
+import { useState,  } from "react";
+import type {MouseEventHandler} from 'react'
 import {
   Box,
   Typography,
@@ -11,7 +12,7 @@ import {
   IconButton,
 } from "@mui/material";
 import { Visibility, VisibilityOff } from "@mui/icons-material";
-import { TShowPassword } from "../../types/common";
+import type { TShowPassword } from "../../types/common";
 import useAuth from "../../hooks/useAuth";
 // styles
 import {

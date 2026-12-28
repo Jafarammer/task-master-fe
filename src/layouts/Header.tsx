@@ -34,7 +34,7 @@ import {
 // custome components
 import { MenuOptions } from "../components";
 // type declaration
-import { TMenuState } from "../types/common";
+import type { TMenuState } from "../types/common";
 
 const Header = () => {
   // router

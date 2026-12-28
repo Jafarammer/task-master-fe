@@ -1,10 +1,10 @@
 import api from "../../app/api";
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import {
+import type {
   IApiParams,
   IApiErrorResponse,
 } from "../../interfaces/commonInterface";
-import { IMyTaskResponse } from "../../interfaces/myTaskInterface";
+import type { IMyTaskResponse } from "../../interfaces/myTaskInterface";
 
 export const fetchAllTask = createAsyncThunk<
   IMyTaskResponse,

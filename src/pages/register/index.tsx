@@ -1,4 +1,5 @@
-import { useState, MouseEventHandler } from "react";
+import { useState,  } from "react";
+import type {MouseEventHandler} from 'react'
 import { Link as RouterLink } from "react-router-dom";
 import {
   Container,
@@ -14,7 +15,7 @@ import {
 } from "@mui/material";
 import { Visibility, VisibilityOff } from "@mui/icons-material";
 import useAuth from "../../hooks/useAuth";
-import { TShowPassword } from "../../types/common";
+import type { TShowPassword } from "../../types/common";
 import { containerSx, fontBodySX, fontTitleSX, formControlSX } from "./styles";
 
 const Register = () => {

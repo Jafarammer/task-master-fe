@@ -1,10 +1,10 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
 import api from "../../app/api";
-import {
+import type {
   IProfileResponse,
   IUpdateProfilePayload,
 } from "../../interfaces/profileInterface";
-import { IApiErrorResponse } from "../../interfaces/commonInterface";
+import type { IApiErrorResponse } from "../../interfaces/commonInterface";
 
 export const fetchProfile = createAsyncThunk<
   IProfileResponse,

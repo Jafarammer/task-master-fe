@@ -1,5 +1,5 @@
 import { alpha } from "@mui/material/styles";
-import { Theme, SxProps } from "@mui/material/styles";
+import type { Theme, SxProps } from "@mui/material/styles";
 
 export const getTaskItemSx =
   (index: number, tasksLength: number): SxProps<Theme> =>

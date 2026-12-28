@@ -1,6 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
 import { fetchTrash, fetchTrashStatistics } from "./trashthunk";
-import {
+import type {
   ITrashResponse,
   ITrashStatisticsResponse,
 } from "../../interfaces/trashInterface";

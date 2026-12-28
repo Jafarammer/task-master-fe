@@ -21,7 +21,7 @@ import { fetchAllTask } from "../../features/myTask/myTaskThunk";
 // custome hooks
 import useMyTask from "../../hooks/useMyTask";
 // types declaration
-import { TMenuState, TPagination } from "../../types/common";
+import type { TMenuState, TPagination } from "../../types/common";
 // reusable components
 import {
   MenuOptions,

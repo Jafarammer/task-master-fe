@@ -1,12 +1,11 @@
-import {
-  useState,
+import { useState, useRef } from "react";
+import type {
   Dispatch,
   SetStateAction,
-  useRef,
   ChangeEventHandler,
   RefObject,
 } from "react";
-import { useFormik, FormikProps } from "formik";
+import { useFormik, type FormikProps } from "formik";
 import { useAppDispatch, useAppSelector } from "../app/hooks";
 import { updateProfile, fetchProfile } from "../features/profile/profileThunk";
 import {
@@ -15,7 +14,7 @@ import {
 } from "../services/profileService";
 import useSnackbarAlert from "./useSnackbarAlert";
 import { validations } from "../validations";
-import {
+import type {
   IUpdateProfilePayload,
   IUpdateProfilePasswordPayload,
 } from "../interfaces/profileInterface";
