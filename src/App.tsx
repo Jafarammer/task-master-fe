@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from "react-router-dom";
-import { SnackbarAlert } from "./components";
+import SnackbarAlert from "./shared/components/feedback/snackbar/SnackbarAlert";
 // layout
 import AuthLayout from "./layouts/AuthLayout";
 import MainLayout from "./layouts/MainLayout";

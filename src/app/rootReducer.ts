@@ -1,5 +1,5 @@
 import { combineReducers } from "@reduxjs/toolkit";
-import snackbarReducer from "../features/components/snackbarSlice";
+import snackbarReducer from "../shared/store/snackbar/snackbarSlice";
 import profileReducer from "../features/profile/profileSlice";
 import myTaskReducer from "../features/myTask/myTaskSlice";
 import trashReducer from "../features/trash/trashSlice";
