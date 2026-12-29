@@ -5,6 +5,7 @@ import type {
   IAuthResponse,
   ILoginResponse,
   IForgotPasswordPayload,
+  IResetPasswordPayload,
 } from "../auth";
 import AUTH_ENDPOINTS from "./authEndpoints";
 
@@ -32,6 +33,17 @@ export const forgotPasswordApi = async (
 ): Promise<IAuthResponse> => {
   const res = await api.post<IAuthResponse>(
     AUTH_ENDPOINTS.FORGOT_PASSWORD,
+    payload,
+  );
+
+  return res.data;
+};
+
+export const resetPasswordApi = async (
+  payload: IResetPasswordPayload,
+): Promise<IAuthResponse> => {
+  const res = await api.post<IAuthResponse>(
+    AUTH_ENDPOINTS.RESET_PASSWORD,
     payload,
   );
 

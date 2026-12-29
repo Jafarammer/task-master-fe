@@ -16,6 +16,12 @@ export interface IForgotPasswordPayload {
   email: string;
 }
 
+export interface IResetPasswordPayload {
+  token: string;
+  newPassword: string;
+  confirmPassword: string;
+}
+
 export interface IAuthResponse<T = unknown> {
   success: boolean;
   message: string;
