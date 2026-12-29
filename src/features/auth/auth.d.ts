@@ -17,3 +17,8 @@ export interface IAuthResponse<T = unknown> {
   message: string;
   data?: T;
 }
+
+export type TShowPassword = {
+  password: boolean;
+  confirmPassword: boolean;
+};
