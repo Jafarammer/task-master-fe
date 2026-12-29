@@ -30,3 +30,9 @@ export const registerSchema = Yup.object().shape({
       return value === password;
     }),
 });
+
+export const forgotPasswordSchema = Yup.object().shape({
+  email: Yup.string()
+    .required("Email is required field!")
+    .email("Invalid email format"),
+});

@@ -32,3 +32,7 @@ export const fontTitleSX = (): SxProps<Theme> => () => ({
 export const formControlSX = (): SxProps<Theme> => () => ({
   my: 1.5,
 });
+
+export const buttonSX = (): SxProps<Theme> => () => ({
+  my: 3,
+});

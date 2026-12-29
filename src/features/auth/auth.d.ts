@@ -12,6 +12,10 @@ export interface IRegisterPayload extends ILoginPayload {
   confirmPassword: string;
 }
 
+export interface IForgotPasswordPayload {
+  email: string;
+}
+
 export interface IAuthResponse<T = unknown> {
   success: boolean;
   message: string;

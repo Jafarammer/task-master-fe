@@ -4,6 +4,7 @@ import type {
   IRegisterPayload,
   IAuthResponse,
   ILoginResponse,
+  IForgotPasswordPayload,
 } from "../auth";
 import AUTH_ENDPOINTS from "./authEndpoints";
 
@@ -22,6 +23,17 @@ export const registerApi = async (
   payload: IRegisterPayload,
 ): Promise<IAuthResponse> => {
   const res = await api.post<IAuthResponse>(AUTH_ENDPOINTS.REGISTER, payload);
+
+  return res.data;
+};
+
+export const forgotPasswordApi = async (
+  payload: IForgotPasswordPayload,
+): Promise<IAuthResponse> => {
+  const res = await api.post<IAuthResponse>(
+    AUTH_ENDPOINTS.FORGOT_PASSWORD,
+    payload,
+  );
 
   return res.data;
 };

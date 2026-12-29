@@ -6,7 +6,7 @@ import { Container, Box, Typography, Link } from "@mui/material";
 import { containerSx, fontTitleSX, fontBodySX } from "../styles";
 import useSnackbarAlert from "@/shared/hooks/useSnackbarAlert";
 
-export const Login = () => {
+const Login = () => {
   // router
   const location = useLocation();
   // hooks
@@ -65,3 +65,5 @@ export const Login = () => {
     </Box>
   );
 };
+
+export default Login;
