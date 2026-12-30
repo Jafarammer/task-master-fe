@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type {MouseEventHandler, Dispatch, SetStateAction} from 'react'
+import type { MouseEventHandler, Dispatch, SetStateAction } from "react";
 import {
   TextField,
   FormControl,

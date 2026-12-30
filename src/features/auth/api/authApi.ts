@@ -49,3 +49,9 @@ export const resetPasswordApi = async (
 
   return res.data;
 };
+
+export const logoutApi = async (): Promise<IAuthResponse> => {
+  const res = await api.post<IAuthResponse>(AUTH_ENDPOINTS.LOGOUT);
+
+  return res.data;
+};
