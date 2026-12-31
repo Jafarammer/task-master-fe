@@ -1,10 +1,16 @@
 import { createSlice } from "@reduxjs/toolkit";
 import type { IProfileState } from "../profile";
-import { fetchProfile } from "./profileThunk";
+import {
+  fetchProfile,
+  updateProfile,
+  updateProfilePicture,
+} from "./profileThunk";
 
 const initialState: IProfileState = {
   profile: null,
   loading: false,
+  updateProfileLoading: false,
+  updatePictureLoading: false,
   error: null,
 };
 
@@ -15,6 +21,8 @@ const profileSlice = createSlice({
     clearProfile: (state) => {
       state.profile = null;
       state.loading = false;
+      state.updateProfileLoading = false;
+      state.updatePictureLoading = false;
       state.error = null;
     },
   },
@@ -30,6 +38,29 @@ const profileSlice = createSlice({
       })
       .addCase(fetchProfile.rejected, (state, action) => {
         state.loading = false;
+        state.error = action.payload ?? "Something went wrong";
+      })
+      .addCase(updateProfile.pending, (state) => {
+        ((state.updateProfileLoading = true), (state.error = null));
+      })
+      .addCase(updateProfile.fulfilled, (state, action) => {
+        state.updateProfileLoading = false;
+        state.profile = action.payload.data ?? null;
+      })
+      .addCase(updateProfile.rejected, (state, action) => {
+        state.updateProfileLoading = false;
+        state.error = action.payload ?? "Something went wrong";
+      })
+      .addCase(updateProfilePicture.pending, (state) => {
+        state.updatePictureLoading = true;
+        state.error = null;
+      })
+      .addCase(updateProfilePicture.fulfilled, (state, action) => {
+        state.updatePictureLoading = false;
+        state.profile = action.payload.data ?? null;
+      })
+      .addCase(updateProfilePicture.rejected, (state, action) => {
+        state.updatePictureLoading = false;
         state.error = action.payload ?? "Something went wrong";
       });
   },

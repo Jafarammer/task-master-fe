@@ -4,6 +4,7 @@ import type {
   IUpdateSecurityResponse,
   IUpdateSecurityPayload,
   IProfileData,
+  IUpdateProfilePayload,
 } from "../profile";
 import PROFILE_ENDPOINTS from "./profileEndpoints";
 
@@ -12,6 +13,27 @@ export const getProfileApi = async (): Promise<
 > => {
   const res = await api.get<IProfileResponse<IProfileData>>(
     PROFILE_ENDPOINTS.GET,
+  );
+
+  return res.data;
+};
+
+export const updateProfileApi = async (
+  payload: IUpdateProfilePayload,
+): Promise<IProfileResponse<IProfileData>> => {
+  const res = await api.patch<IProfileResponse<IProfileData>>(
+    PROFILE_ENDPOINTS.UPDATE_PROFILE,
+    payload,
+  );
+  return res.data;
+};
+
+export const updateProfilePictureApi = async (
+  payload: FormData,
+): Promise<IProfileResponse<IProfileData>> => {
+  const res = await api.patch<IProfileResponse<IProfileData>>(
+    PROFILE_ENDPOINTS.UPDATE_PICTURE,
+    payload,
   );
 
   return res.data;

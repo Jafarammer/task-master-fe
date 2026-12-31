@@ -1,6 +1,6 @@
 export interface IUpdateProfilePayload {
-  fullName: string;
-  email: string;
+  fullName?: string;
+  email?: string;
 }
 
 export interface IUpdateSecurityPayload {
@@ -36,5 +36,7 @@ export interface IProfileData {
 export interface IProfileState {
   profile: IProfileData | null;
   loading: boolean;
+  updateProfileLoading: boolean;
+  updatePictureLoading: boolean;
   error: string | null;
 }
