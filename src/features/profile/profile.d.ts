@@ -24,3 +24,17 @@ export type TShowPassword = {
   newPassword: boolean;
   confirmPassword: boolean;
 };
+
+export interface IProfileData {
+  id: string;
+  fullName: string;
+  email: string;
+  profilePicture: string;
+  profilePictureId: string;
+}
+
+export interface IProfileState {
+  profile: IProfileData | null;
+  loading: boolean;
+  error: string | null;
+}

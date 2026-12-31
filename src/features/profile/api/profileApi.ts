@@ -3,8 +3,19 @@ import type {
   IProfileResponse,
   IUpdateSecurityResponse,
   IUpdateSecurityPayload,
+  IProfileData,
 } from "../profile";
 import PROFILE_ENDPOINTS from "./profileEndpoints";
+
+export const getProfileApi = async (): Promise<
+  IProfileResponse<IProfileData>
+> => {
+  const res = await api.get<IProfileResponse<IProfileData>>(
+    PROFILE_ENDPOINTS.GET,
+  );
+
+  return res.data;
+};
 
 export const updateSecurityApi = async (
   payload: IUpdateSecurityPayload,

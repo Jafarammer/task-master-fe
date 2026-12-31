@@ -1,6 +1,8 @@
 import { useState, type MouseEventHandler } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import useUpdateSecurity from "../hooks/useUpdateSecurity";
+import useUpdateProfile from "../hooks/uesUpdateProfile";
+import useProfile from "@/hooks/useProfile";
 import {
   Box,
   Typography,
@@ -35,7 +37,9 @@ const Profile = () => {
   const [searchParams] = useSearchParams();
   const filterParams = parseParams(searchParams.get("filter"));
   // hooks
-  const security = useUpdateSecurity();
+  const profile = useProfile();
+  const updateProfile = useUpdateProfile();
+  const updateScurity = useUpdateSecurity();
   // useState
   const [open, setOpen] = useState<boolean>(false);
   const [showPassword, setShowPassword] = useState<TShowPassword>({
@@ -99,9 +103,9 @@ const Profile = () => {
           </Stack>
           {open && (
             <FormSecurity
-              formik={security.formik}
+              formik={updateScurity.formik}
               openFormSecurity={openFormSecurity}
-              loading={security.loading}
+              loading={updateScurity.loading}
               onTogglePassword={onTogglePassword}
               onMousePassword={onMousePassword}
               showPassword={showPassword}
